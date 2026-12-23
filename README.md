@@ -1,3 +1,31 @@
+# WOW GUST JUST POWERED UP
+
+this is my fork of [GUST](https://github.com/nautilus-os/GUST), the single-file web proxy from [Nautilus Labs](https://github.com/nautilus-os).
+
+i host a copy on github pages: <https://astrobunnystar.github.io/WOW-GUST-JUST-POWERED-UP-/>
+
+right now i haven't changed the code. this fork is the same as upstream `main`, just forked and hosted here so i have my own copy to open and share. if you want the real project, updates and docs, go to upstream: <https://github.com/nautilus-os/GUST>.
+
+## what it is
+
+GUST is a web proxy that lives in one html file. no server, no setup, no service worker. you can open it as a local file or put it on any static host. it uses libcurl.js in WebAssembly and the Wisp protocol to fetch pages and rewrite links, then shows them in a sandboxed iframe.
+
+## how to use it
+
+1. open `index.html` from this repo in a modern browser, or download it and open that.
+2. for everything else, like settings, Wisp servers, the skins, the AI sidebar and the alternate formats in `alts/`, read the [upstream README](https://github.com/nautilus-os/GUST#readme).
+3. `GUST-Patcher.html` is also here, same as upstream.
+
+## credits and license
+
+GUST was made by [Nautilus Labs](https://github.com/nautilus-os) and all the people listed in its README. all credit for the proxy goes to them. this fork is only hosted by Lunamix_ (AstroBunnyStar), and i'm not claiming their work as mine.
+
+GUST is licensed under [AGPL-3.0](LICENSE), same as upstream. the upstream README is kept below as it is, with its credits and notes.
+
+---
+
+below is the upstream README, unchanged.
+
 <div align="center">
 
 <img width="381" height="116" alt="image(1)" src="https://github.com/user-attachments/assets/2de50ea3-8caf-44da-b30e-a52f540ac30b" />
